@@ -1,0 +1,11 @@
+venv/
+build/
+managed_components/
+.cache/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+sdkconfig.old
+dependencies.lock
+.env
