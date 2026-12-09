@@ -4,7 +4,7 @@ Put photos and videos of the working project here.
 
 ```
 media/
-├── photos/    real photos (JPG/PNG)
+├── photos/    real photos (JPEG/PNG/JPG)
 └── videos/    demo videos (MP4)
 ```
 
