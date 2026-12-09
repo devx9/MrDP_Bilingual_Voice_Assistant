@@ -18,7 +18,3 @@ media/
 | `videos/01_demo_english.mp4` | Asking a question in English |
 | `videos/02_demo_hindi.mp4` | Asking a question in Hindi |
 
-**Tips**
-- Keep each file under 25 MB if you upload through the GitHub website.
-- Compress a video on Mac with: `ffmpeg -i input.mov -vcodec libx264 -crf 28 -vf scale=1280:-2 output.mp4`
-- Do not show WiFi names, passwords, IP addresses or API keys on screen when recording.
